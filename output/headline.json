@@ -1,0 +1,272 @@
+{
+  "recon": [
+    {
+      "bank": "OSB Group",
+      "entity": "OSB Group PLC (consolidated)",
+      "period": "31 Dec 2025",
+      "outflow_lines_sum": 2171.5,
+      "outflows_published": 2171.6,
+      "lines_minus_published": -0.09999999999990905,
+      "net_outflows_published": 1898.6,
+      "hqla": 3181.5,
+      "lcr_ratio_of_averages": 1.6757084167281155,
+      "lcr_published_average_of_ratios": 1.695,
+      "gap_pts": -1.9291583271884516
+    },
+    {
+      "bank": "Paragon Bank",
+      "entity": "Paragon Bank regulatory group",
+      "period": "30 Sep 2025",
+      "outflow_lines_sum": 1931.5999999999997,
+      "outflows_published": 1931.2,
+      "lines_minus_published": 0.3999999999996362,
+      "net_outflows_published": 1583.5,
+      "hqla": 2439.5,
+      "lcr_ratio_of_averages": 1.540574676349858,
+      "lcr_published_average_of_ratios": 1.54,
+      "gap_pts": 0.05746763498579721
+    },
+    {
+      "bank": "Metro Bank",
+      "entity": "Metro Bank Holdings PLC (consolidated)",
+      "period": "31 Dec 2025",
+      "outflow_lines_sum": 1962.0,
+      "outflows_published": 1962.0,
+      "lines_minus_published": 0.0,
+      "net_outflows_published": 1773.0,
+      "hqla": 5552.0,
+      "lcr_ratio_of_averages": 3.13141567963903,
+      "lcr_published_average_of_ratios": 3.14,
+      "gap_pts": -0.8584320360970121
+    }
+  ],
+  "mix": [
+    {
+      "bank": "OSB Group",
+      "retail_deposits": 22697.8,
+      "on_demand_retail": 15945.9,
+      "stable_share_of_retail": 0.5037933191763079,
+      "less_stable_share_of_retail": 0.19873732255989565,
+      "exempt_share_of_retail": 0.2974693582637965,
+      "less_stable_share_of_on_demand": 0.28288776425288004,
+      "hqla_to_retail": 0.14016776956357005,
+      "wholesale_share_of_outflows": 0.14846880036840893
+    },
+    {
+      "bank": "Paragon Bank",
+      "retail_deposits": 16231.4,
+      "on_demand_retail": 12386.5,
+      "stable_share_of_retail": 0.09242579198343952,
+      "less_stable_share_of_retail": 0.6706938403341671,
+      "exempt_share_of_retail": 0.2368803676823934,
+      "less_stable_share_of_on_demand": 0.8788842691640092,
+      "hqla_to_retail": 0.15029510701479848,
+      "wholesale_share_of_outflows": 0.0
+    },
+    {
+      "bank": "Metro Bank",
+      "retail_deposits": 11261.0,
+      "on_demand_retail": 10777.0,
+      "stable_share_of_retail": 0.583873545866264,
+      "less_stable_share_of_retail": 0.37314625699316223,
+      "exempt_share_of_retail": 0.04298019714057366,
+      "less_stable_share_of_on_demand": 0.3899044260926046,
+      "hqla_to_retail": 0.49302903827368794,
+      "wholesale_share_of_outflows": 0.4444444444444444
+    }
+  ],
+  "stress": [
+    {
+      "bank": "OSB Group",
+      "LCR from published lines": 1.6757966815907295,
+      "Name-specific run, 30 days": 0.8834616479343548,
+      "Market-wide stress, 30 days": 1.3012482821804858,
+      "7-day net outflow": 1789.6983333333333,
+      "7-day outflow as share of buffer": 0.5625328723348525
+    },
+    {
+      "bank": "Paragon Bank",
+      "LCR from published lines": 1.5402828639979798,
+      "Name-specific run, 30 days": 0.8039891307392777,
+      "Market-wide stress, 30 days": 1.246197424848855,
+      "7-day net outflow": 1766.195,
+      "7-day outflow as share of buffer": 0.7239987702398032
+    },
+    {
+      "bank": "Metro Bank",
+      "LCR from published lines": 3.13141567963903,
+      "Name-specific run, 30 days": 1.530847177224788,
+      "Market-wide stress, 30 days": 2.3258834125803816,
+      "7-day net outflow": 1897.65,
+      "7-day outflow as share of buffer": 0.34179574927953893
+    }
+  ],
+  "reverse": [
+    {
+      "bank": "OSB Group",
+      "run_to_exhaust_buffer": 0.15075348522190657,
+      "boe_capacity_counted": NaN,
+      "run_to_exhaust_buffer_and_boe": NaN,
+      "boe_note": "Mortgages and retained notes are pre-positioned with the Bank of England, but no drawing capacity is published"
+    },
+    {
+      "bank": "Paragon Bank",
+      "run_to_exhaust_buffer": 0.1908367981269931,
+      "boe_capacity_counted": 3218.3,
+      "run_to_exhaust_buffer_and_boe": 0.45065999273402496,
+      "boe_note": "GBP 4,168.3m of supported drawings less GBP 950.0m already drawn at 30 Sep 2025 (a cautious reading)"
+    },
+    {
+      "bank": "Metro Bank",
+      "run_to_exhaust_buffer": 0.4275772478426278,
+      "boe_capacity_counted": NaN,
+      "run_to_exhaust_buffer_and_boe": NaN,
+      "boe_note": "Collateral value before the Bank's haircut, so not counted as capacity here"
+    }
+  ],
+  "nsfr": [
+    {
+      "bank": "OSB Group",
+      "asf": 26596.3,
+      "rsf": 18911.8,
+      "nsfr_published": 1.406,
+      "asf_over_rsf": 1.406333611819076,
+      "headroom": 7684.5
+    },
+    {
+      "bank": "Paragon Bank",
+      "asf": 18036.8,
+      "rsf": 13007.8,
+      "nsfr_published": 1.387,
+      "asf_over_rsf": 1.386614185334953,
+      "headroom": 5029.0
+    },
+    {
+      "bank": "Metro Bank",
+      "asf": 13965.0,
+      "rsf": 8448.0,
+      "nsfr_published": 1.65,
+      "asf_over_rsf": 1.6530539772727273,
+      "headroom": 5517.0
+    }
+  ],
+  "latest": [
+    {
+      "bank": "OSB Group",
+      "period": "30 Sep 2025",
+      "lcr": 1.818,
+      "nsfr": 1.41,
+      "source": "OSB Group Pillar 3 Q3 2026 (UK KM1 comparative column)"
+    },
+    {
+      "bank": "OSB Group",
+      "period": "31 Dec 2025",
+      "lcr": 1.695,
+      "nsfr": 1.406,
+      "source": "OSB Group Pillar 3 Q3 2026 (UK KM1 comparative column)"
+    },
+    {
+      "bank": "OSB Group",
+      "period": "31 Mar 2026",
+      "lcr": 1.709,
+      "nsfr": 1.404,
+      "source": "OSB Group Pillar 3 Q3 2026 (UK KM1 comparative column)"
+    },
+    {
+      "bank": "OSB Group",
+      "period": "30 Jun 2026",
+      "lcr": 1.72,
+      "nsfr": 1.404,
+      "source": "OSB Group Pillar 3 Q3 2026 (UK KM1 comparative column)"
+    },
+    {
+      "bank": "OSB Group",
+      "period": "30 Sep 2026",
+      "lcr": 1.701,
+      "nsfr": 1.399,
+      "source": "OSB Group Pillar 3 Q3 2026 (UK KM1)"
+    },
+    {
+      "bank": "Paragon Bank",
+      "period": "30 Sep 2025",
+      "lcr": 1.54,
+      "nsfr": 1.387,
+      "source": "Paragon Banking Group Pillar III 30 September 2025"
+    },
+    {
+      "bank": "Paragon Bank",
+      "period": "31 Mar 2026",
+      "lcr": 1.456,
+      "nsfr": 1.349,
+      "source": "Paragon Banking Group half-year Pillar III 31 March 2026 (UK KM1)"
+    },
+    {
+      "bank": "Metro Bank",
+      "period": "30 Jun 2025",
+      "lcr": 4.27,
+      "nsfr": 1.69,
+      "source": "Metro Bank Holdings Pillar 3 30 June 2025 (UK KM1)"
+    },
+    {
+      "bank": "Metro Bank",
+      "period": "31 Dec 2025",
+      "lcr": 3.14,
+      "nsfr": 1.65,
+      "source": "Metro Bank Holdings Pillar 3 30 June 2026 (UK KM1 comparative column)"
+    },
+    {
+      "bank": "Metro Bank",
+      "period": "30 Jun 2026",
+      "lcr": 2.88,
+      "nsfr": 1.59,
+      "source": "Metro Bank Holdings Pillar 3 30 June 2026 (UK KM1)"
+    }
+  ],
+  "rates": {
+    "OSB Group": {
+      "retail_stable": 0.04999562745955401,
+      "retail_less_stable": 0.12174954000310362,
+      "retail_exempt_and_other": 0.011952191235059762,
+      "wholesale_operational": null,
+      "wholesale_non_operational": 0.3997520148791072,
+      "unsecured_debt": 1.0,
+      "secured_wholesale": null,
+      "derivatives_collateral": 1.0,
+      "credit_liquidity_facilities": null,
+      "other_contractual": 0.2823529411764706,
+      "other_contingent": 0.3019532500800512,
+      "inflows_performing": 0.6262939958592133,
+      "inflows_other": 1.0
+    },
+    "Paragon Bank": {
+      "retail_stable": 0.04999333422210372,
+      "retail_less_stable": 0.13164252317132544,
+      "retail_exempt_and_other": 0.0,
+      "wholesale_operational": null,
+      "wholesale_non_operational": null,
+      "unsecured_debt": 1.0,
+      "secured_wholesale": null,
+      "derivatives_collateral": 1.0,
+      "credit_liquidity_facilities": 0.22797927461139897,
+      "other_contractual": 0.1901872856766025,
+      "other_contingent": 0.3663911845730028,
+      "inflows_performing": 0.5117340286831812,
+      "inflows_other": 0.9305459571527299
+    },
+    "Metro Bank": {
+      "retail_stable": 0.050038022813688215,
+      "retail_less_stable": 0.11899095668729176,
+      "retail_exempt_and_other": 0.045454545454545456,
+      "wholesale_operational": 0.24964539007092199,
+      "wholesale_non_operational": 0.4809951624049758,
+      "unsecured_debt": null,
+      "secured_wholesale": 1.0,
+      "derivatives_collateral": 1.0,
+      "credit_liquidity_facilities": 0.09163346613545817,
+      "other_contractual": 0.21518987341772153,
+      "other_contingent": 0.22533333333333333,
+      "inflows_performing": 0.8251748251748252,
+      "inflows_other": 0.21580547112462006
+    }
+  }
+}
